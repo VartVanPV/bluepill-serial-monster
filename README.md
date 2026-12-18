@@ -1,5 +1,5 @@
 # bluepill-serial-monster
-
+  
 _bluepill-serial-monster_ is a firmware for _STM32 Blue Pill_ that turns it
 into a _3 Port USB-to-Serial_ adapter. The firmware implements a USB 2.0
 full-speed composite device that consists of 3 USB CDC devices.
